@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To My Cutie Pie 💕🩷</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Roboto:wght@300;400&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ff85b3;
+      --primary-light: #ffe0ed;
+      --accent: #ff4d94;
+      --dark: #3d1e2f;
+      --light: #fff5fa;
+      --glass: rgba(255, 255, 255, 0.72);
+      --glow: rgba(255, 105, 180, 0.25);
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #fff5fa 0%, #ffe4f0 35%, #ffd1e8 70%, #ffadd6 100%);
+      color: var(--dark);
+      line-height: 1.8;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: '💗 🌸 🩰 ✨ 🎀 🌷 💕 🦢 💖';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      font-size: 2.4rem;
+      opacity: 0.06;
+      line-height: 1.8;
+      z-index: -2;
+      user-select: none;
+      animation: drift 140s linear infinite;
+    }
+
+    @keyframes drift {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(-140vh) rotate(360deg); }
+    }
+
+    header {
+      text-align: center;
+      padding: 160px 20px 100px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .rose-decor {
+      position: absolute;
+      top: 8%;
+      left: 5%;
+      width: 280px;
+      height: auto;
+      opacity: 0.88;
+      z-index: 0;
+      filter: drop-shadow(0 20px 40px rgba(255,105,180,0.4));
+      pointer-events: none;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 5.6rem;
+      margin-bottom: 0.2rem;
+      letter-spacing: 3px;
+      color: var(--dark);
+      text-shadow: 0 4px 20px rgba(255,105,180,0.3);
+      position: relative;
+      z-index: 1;
+    }
+
+    .subtitle {
+      font-size: 1.9rem;
+      font-weight: 400;
+      letter-spacing: 1.8px;
+      color: var(--accent);
+      opacity: 0.95;
+      position: relative;
+      z-index: 1;
+    }
+
+    .message, #timer {
+      max-width: 880px;
+      margin: 90px auto;
+      padding: 52px 40px;
+      text-align: center;
+      font-size: 1.35rem;
+      background: var(--glass);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-radius: 36px;
+      box-shadow: 0 20px 70px var(--glow), inset 0 0 24px rgba(255,255,255,0.5);
+      border: 1px solid rgba(255,255,255,0.5);
+      position: relative;
+      z-index: 1;
+    }
+
+    #typed-text {
+      font-family: 'Dancing Script', cursive;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 2.8rem;
+      min-height: 3.2rem;
+      margin: 1.4rem 0;
+      letter-spacing: 1.2px;
+    }
+
+    .video-section {
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .video-section video {
+      width: 100%;
+      max-width: 900px;
+      border-radius: 36px;
+      box-shadow: 0 20px 70px rgba(255,105,180,0.4);
+      background: #000;
+      border: 6px solid rgba(255,255,255,0.55);
+      transition: all 0.5s ease;
+    }
+
+    .video-section video:hover {
+      transform: scale(1.018);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 32px;
+      padding: 70px 20px;
+      max-width: 1380px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 32px;
+    }
+
+    .gallery img.main-img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      border-radius: 32px;
+      box-shadow: 0 14px 50px rgba(0,0,0,0.18);
+      transition: all 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+      border: 5px solid rgba(255,255,255,0.75);
+    }
+
+    .gallery-item:hover .main-img {
+      transform: scale(1.10) translateY(-14px);
+      box-shadow: 0 28px 80px rgba(255,105,180,0.5);
+      border-color: var(--primary);
+    }
+
+    .cute-overlay {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 90px;
+      height: 90px;
+      object-fit: contain;
+      opacity: 0.90;
+      pointer-events: none;
+      transition: transform 0.45s ease;
+    }
+
+    .gallery-item:hover .cute-overlay {
+      transform: scale(1.25) rotate(15deg);
+    }
+
+    #timer strong {
+      color: var(--accent);
+      font-size: 3.6rem;
+      font-family: 'Dancing Script', cursive;
+      letter-spacing: 2.5px;
+    }
+
+    .heart {
+      color: #ff1493;
+      font-size: 2.4rem;
+      animation: heartbeat 1.9s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.20); }
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.94);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    .modal img {
+      max-width: 95%;
+      max-height: 94vh;
+      border-radius: 32px;
+      box-shadow: 0 0 90px rgba(255,105,180,0.75);
+      border: 7px solid rgba(255,255,255,0.65);
+    }
+
+    .close {
+      position: absolute;
+      top: 60px;
+      right: 70px;
+      color: white;
+      font-size: 5rem;
+      cursor: pointer;
+      text-shadow: 0 0 20px var(--accent);
+      transition: transform 0.3s;
+    }
+
+    .close:hover { transform: scale(1.25); }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 4.2rem; }
+      .rose-decor { width: 200px; top: 6%; left: 4%; }
+      .gallery img.main-img { height: 380px; }
+      .close { font-size: 4rem; right: 40px; top: 40px; }
+      .cute-overlay { width: 70px; height: 70px; top: 16px; right: 16px; }
+      #typed-text { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="rose.jpeg" alt="Elegant Pink Rose" class="rose-decor">
+    <h1>My Baby Louise 💕🩷</h1>
+    <p class="subtitle">My favorite person🌸✨💗🦢</p>
+  </header>
+
+  <section class="message">
+    <p>From the very first time I saw your adorable smile... 💗🌷🩰</p>
+    <p id="typed-text"></p>
+    <p>...to every giggle, every cute pout, every sweet hug, you make my heart go doki doki every day 💞✨🎀</p>
+  </section>
+
+  <section id="timer">
+    <p>We've been together for</p>
+    <p><strong>999999999999🤪🤪</strong> days <span class="heart">💖🩷🎀</span></p>
+  </section>
+
+  <section class="video-section">
+    <video autoplay loop playsinline controls>
+      <source src="video1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <section class="gallery">
+    <div class="gallery-item"><img class="main-img" src="1.jpeg" alt=""><img src="emoji1.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="2.jpeg" alt=""><img src="emoji2.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="3.jpeg" alt=""><img src="emojis3.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="4.jpeg" alt=""><img src="emojis4.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="5.jpeg" alt=""><img src="emojis5.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="6.jpeg" alt=""><img src="emojis7.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="7.jpeg" alt=""><img src="emoji1.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="8.jpeg" alt=""><img src="emoji2.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="9.jpeg" alt=""><img src="emojis3.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="10.jpeg" alt=""><img src="emojis4.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="11.jpeg" alt=""><img src="emojis5.jpeg" class="cute-overlay" alt="cute"></div>
+    <div class="gallery-item"><img class="main-img" src="13.jpeg" alt=""><img src="emojis7.jpeg" class="cute-overlay" alt="cute"></div>
+  </section>
+
+  <div class="modal" id="modal">
+    <span class="close" id="close">×</span>
+    <img id="modalImg" src="" alt="">
+  </div>
+
+  <script>
+    const textElement = document.getElementById('typed-text');
+    const fullText = "you became my favorite reason to smile every single day, But i act cool bleh 💕✨🩷🎀";
+    let i = 0;
+
+    function typeWriter() {
+      if (i < fullText.length) {
+        textElement.innerHTML += fullText.charAt(i);
+        i++;
+        setTimeout(typeWriter, 60);
+      }
+    }
+
+    setTimeout(typeWriter, 1400);
+
+    const modal = document.getElementById('modal');
+    const modalImg = document.getElementById('modalImg');
+    const close = document.getElementById('close');
+
+    document.querySelectorAll('.main-img').forEach(img => {
+      img.addEventListener('click', () => {
+        modal.style.display = 'flex';
+        modalImg.src = img.src;
+      });
+    });
+
+    close.addEventListener('click', () => modal.style.display = 'none');
+    modal.addEventListener('click', e => { 
+      if (e.target === modal) modal.style.display = 'none'; 
+    });
+  </script>
+</body>
+</html>
